@@ -208,12 +208,12 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
-- **[PolyQuant](https://polyquant.vip)**: Non-custodial Polymarket copy trading: pick a wallet from a daily board or paste any address, follow it in a public paper simulation, and set a per-trade cap and a daily budget.
-  Live copy trading is an invite-only beta with a waitlist. Funds stay in a deposit wallet you control; the session key trades within your limits and cannot withdraw.
-  - **Best for:** trying a copy of a Polymarket wallet on paper before deciding whether to join the live beta waitlist.
+- **[PolyQuant](https://polyquant.vip)**: Non-custodial Polymarket copy trading, live and open to everyone: pick a wallet from a daily board or paste any address, test on paper, then go live with a per-trade cap and a daily budget.
+  Open to anyone with a wallet, with no waitlist. Funds stay in a deposit wallet you control; the session key trades within your limits and cannot withdraw.
+  - **Best for:** trying a copy of a Polymarket wallet on paper before going live.
   - **Team:** not publicly listed.
   - **Pricing:** listed on the [site](https://polyquant.vip) and in the [terms](https://polyquant.vip/terms).
-  - **Phase:** beta (paper simulation public; live copy trading in an invite-only beta via waitlist).
+  - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
